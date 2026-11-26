@@ -1,8 +1,8 @@
 # Python Syntax Errors: Common Mistakes and How to Fix Them
 
-[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)]([https://oxylabs.go2cloud.org/aff_c?offer_id=7&aff_id=877&url_id=112](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=python-syntax-errors-github&transaction_id=102f49063ab94276ae8f116d224b67))
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)]([https://oxylabs.go2cloud.org/aff_c?offer_id=7&aff_id=877&url_id=112](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877))
 
-<a href="https://oxylabs.io"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
+<a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
@@ -20,7 +20,7 @@
 This article examines how to read and fix Python syntax errors with the
 help of practical web scraping examples.
 
-For a detailed explanation, see our [<u>blog post</u>](https://oxylabs.io/blog/python-syntax-errors).
+For a detailed explanation, see our [<u>blog post</u>](https://oxylabs.io/blog/python-syntax-errors?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877).
 
 ## How to read Python syntax errors
 
@@ -98,7 +98,7 @@ for key, value in prices.items():
 
 ### Misplaced, missing, or mismatched punctuation
 
-1.  Ensure that parentheses `()`, brackets `[]`, and braces `{}` are properly closed. When left unclosed, the Python interpreter treats everything following the first parenthesis, bracket, or brace as a single statement. Take a look at this web scraping code sample that sends parsing instructions to our [web scraping tool](https://oxylabs.io/products/scraper-api/web):
+1.  Ensure that parentheses `()`, brackets `[]`, and braces `{}` are properly closed. When left unclosed, the Python interpreter treats everything following the first parenthesis, bracket, or brace as a single statement. Take a look at this web scraping code sample that sends parsing instructions to our [web scraping tool](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877):
 
 ```python
 payload = {
@@ -489,4 +489,4 @@ SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
 You can fix the issue by using the double equal sign `==` between `price_1` and `price_2` instead of `=`, which will print the
 correct result.
 
-Check out our [<u>blog post</u>](https://oxylabs.io/blog/python-syntax-errors) to find out more about Python syntax errors. There, you’ll find an explanation of syntax errors, their common causes, and some tips for avoiding them.
+Check out our [<u>blog post</u>](https://oxylabs.io/blog/python-syntax-errors?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877) to find out more about Python syntax errors. There, you’ll find an explanation of syntax errors, their common causes, and some tips for avoiding them.
