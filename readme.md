@@ -8,6 +8,7 @@
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
+  - [What is a Python syntax error?](#what-is-a-python-syntax-error)
   - [How to read Python syntax errors](#how-to-read-python-syntax-errors)
   - [How to fix syntax errors](#how-to-fix-syntax-errors)
     * [Misplaced, missing, or mismatched punctuation](#misplaced-missing-or-mismatched-punctuation)
@@ -15,12 +16,29 @@
     * [Illegal characters in variable names](#illegal-characters-in-variable-names)
     * [Incorrect indentation](#incorrect-indentation)
     * [Incorrect use of the assignment operator (=)](#incorrect-use-of-the-assignment-operator)
+  - [Practical use cases](#practical-use-cases)
+  - [Why choose Oxylabs?](#why-choose-oxylabs)
+  - [FAQ](#faq)
+  - [Learn more](#learn-more)
+  - [Contacts](#contacts)
 
 
 This article examines how to read and fix Python syntax errors with the
 help of practical web scraping examples.
 
 For a detailed explanation, see our [<u>blog post</u>](https://oxylabs.io/blog/python-syntax-errors?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877).
+
+## What is a Python syntax error?
+
+A syntax error is Python refusing to run your file at all. Before the first line executes, the
+interpreter parses the whole module; if any part of it is not valid Python, parsing stops and you
+get a `SyntaxError` with a line number and a caret. Nothing in the file has run at that point,
+which is why a print statement at the top will not appear.
+
+The reported position is where the parser gave up, not necessarily where you made the mistake — an
+unclosed bracket is usually reported on the following line, because everything up to that point was
+still a plausible continuation. Learning to read the message backwards from that point is most of
+the skill, and this guide works through the common cases with web scraping examples.
 
 ## How to read Python syntax errors
 
@@ -98,7 +116,7 @@ for key, value in prices.items():
 
 ### Misplaced, missing, or mismatched punctuation
 
-1.  Ensure that parentheses `()`, brackets `[]`, and braces `{}` are properly closed. When left unclosed, the Python interpreter treats everything following the first parenthesis, bracket, or brace as a single statement. Take a look at this web scraping code sample that sends parsing instructions to our [web scraping tool](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877):
+1.  Ensure that parentheses `()`, brackets `[]`, and braces `{}` are properly closed. When left unclosed, the Python interpreter treats everything following the first parenthesis, bracket, or brace as a single statement. Take a look at this web scraping code sample that sends parsing instructions to our [web scraping tool](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877):
 
 ```python
 payload = {
@@ -490,3 +508,58 @@ You can fix the issue by using the double equal sign `==` between `price_1` and 
 correct result.
 
 Check out our [<u>blog post</u>](https://oxylabs.io/blog/python-syntax-errors?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877) to find out more about Python syntax errors. There, you’ll find an explanation of syntax errors, their common causes, and some tips for avoiding them.
+
+## Practical use cases
+
+| Use case | What it shows |
+| --- | --- |
+| Reading a traceback | Which part of the message points at the real cause, and which does not |
+| Punctuation | Unclosed brackets, braces and quotes, and why the caret lands a line too late |
+| Keywords | Misspelled, misplaced or missing keywords in `if`, `for` and `def` statements |
+| Variable names | Illegal characters and names that collide with reserved words |
+| Indentation | Mixed tabs and spaces, and blocks that do not line up |
+| Assignment vs comparison | `=` used where `==` is meant, inside conditions |
+
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Why does Python point at the wrong line?
+
+Because the parser reports where the code stopped making sense, not where it went wrong. An unclosed `(` lets the parser keep reading the next line as part of the same expression, so the error surfaces one or more lines down. When the reported line looks fine, check the line above it first.
+
+### What is the difference between a syntax error and a runtime error?
+
+A syntax error is found while parsing, so the program never starts. A runtime error — `NameError`, `TypeError`, `ZeroDivisionError` — happens while running, which means everything before it did execute. Only the second kind can be caught with `try`/`except`.
+
+### Why do I get `IndentationError` when the code looks aligned?
+
+Almost always because tabs and spaces are mixed. They can look identical in an editor while being different characters to Python. Set the editor to insert spaces and make whitespace visible; the problem usually becomes obvious at once.
+
+### What does `SyntaxError: invalid syntax` with no detail mean?
+
+It is the parser's fallback message when it cannot guess your intent. The usual causes are a missing colon at the end of an `if`, `for` or `def` line, `=` where `==` was meant, or a keyword used as a variable name. Recent Python versions give far more specific messages, so upgrading is itself a debugging aid.
+
+### How do I catch these before running the code?
+
+Run a linter. `python -m py_compile file.py` parses without executing, and tools such as `flake8` or `ruff` catch syntax and style problems as you type when wired into the editor.
+
+## Learn more
+
+- [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877) — managed fetching, rendering and parsing, and its [documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877)
+- [Python syntax errors](https://oxylabs.io/blog/python-syntax-errors?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877) — the full write-up
+- [Python web scraping](https://oxylabs.io/blog/python-web-scraping?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877) — the kind of code the examples here are drawn from
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877)
+- [Web scraping tutorials](https://github.com/oxylabs/web-scraping-tutorials) — the full index of Oxylabs tutorial repositories
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=python-syntax-errors&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
